@@ -12,3 +12,6 @@
 
 ### T-01: Securely log in
 - Auctioneer can securely log in to access auction management features.
+
+### T-02: Schedule Auctions
+- Auctioneer can schedule auctions so that auctions start at the correct time.
