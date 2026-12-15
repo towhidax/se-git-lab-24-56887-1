@@ -1,9 +1,11 @@
-T-02: Schedule Auctions
+Card ID: T-02
+
+Title: Manage User Accounts
 
 User Story:
-As an Auctioneer,
-I want to schedule auctions,
-So that auctions start at the correct time.
+As an Admin,
+I want to manage user accounts,
+So that I can maintain platform integrity.
 
 Acceptance Criteria:
-1. Auction schedule is saved successfully.
+1. Users can be viewed, updated, suspended, and removed.
