@@ -1,0 +1,9 @@
+T-02: Schedule Auctions
+
+User Story:
+As an Auctioneer,
+I want to schedule auctions,
+So that auctions start at the correct time.
+
+Acceptance Criteria:
+1. Auction schedule is saved successfully.
