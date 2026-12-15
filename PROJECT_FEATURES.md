@@ -10,8 +10,8 @@
 6. Manage User Profile
 7. Manage Orders
 
-### T-01: Securely log in
-- Auctioneer can securely log in to access auction management features.
+### T-01: Securely Log In
+- Admin can securely log in to access the admin dashboard.
 
 ### T-02: Schedule Auctions
 - Auctioneer can schedule auctions so that auctions start at the correct time.
