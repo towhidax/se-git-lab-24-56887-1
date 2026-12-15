@@ -1,12 +1,11 @@
 Card ID: T-01
 
-Title: Securely log in
+Title: Securely Log In
 
 User Story:
-As an Auctioneer,
+As an Admin,
 I want to securely log in,
-So that I can access auction management features.
+So that I can access the admin dashboard.
 
 Acceptance Criteria:
-1. The Auctioneer dashboard is accessible after successful authentication.
-2. Only authenticated users can access auction management features.
+1. The Admin dashboard is accessible after successful authentication.
