@@ -16,3 +16,5 @@
 - Added T-02: Schedule Auctions user story.
 
 - Corrected T-01: Securely Log In for Admin.
+
+- Corrected T-02: Manage User Accounts for Admin.

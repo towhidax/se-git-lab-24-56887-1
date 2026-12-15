@@ -13,5 +13,5 @@
 ### T-01: Securely Log In
 - Admin can securely log in to access the admin dashboard.
 
-### T-02: Schedule Auctions
-- Auctioneer can schedule auctions so that auctions start at the correct time.
+### T-02: Manage User Accounts
+- Admin can manage user accounts to maintain platform integrity.
