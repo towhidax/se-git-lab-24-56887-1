@@ -1,0 +1,14 @@
+\# Changelog
+
+
+
+\## Version 1.0.0
+
+
+
+\- Created the Artasty project.
+
+\- Added initial project documentation.
+
+\- Added project information and features.
+
